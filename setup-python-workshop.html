@@ -433,21 +433,28 @@ of the window.</p>
 will keep working in the example-files environment.</p>
 </div>
 <div class="section level3">
-<h3 id="install-pandas-and-seaborn">Install <code>pandas</code> and <code>seaborn</code>
-<a class="anchor" aria-label="anchor" href="#install-pandas-and-seaborn"></a></h3>
+<h3 id="install-the-required-packages">Install the required packages<a class="anchor" aria-label="anchor" href="#install-the-required-packages"></a></h3>
+<p>We need three packages:</p>
+<ul><li>
+<code>pandas</code> and <code>seaborn</code>, which we use
+throughout the lesson, and</li>
+<li>
+<code>ipykernel</code>, which is what lets Positron run Python
+interactively in its <strong>Console</strong>.</li>
+</ul><p>Positron may offer to install <code>ipykernel</code> for you
+automatically when you first open the Console or create the environment.
+If it does, accept. Otherwise, install it along with the others as
+below.</p>
 <ol style="list-style-type: decimal"><li>Open the <strong>Packages pane</strong>: click the
-<strong>Packages</strong> icon (the one that looks like a cardboard box)
-in the Activity Bar on the left, or open the Command Palette and run
-<code>View: Packages</code>.</li>
-<li>Click the three dots at the top-right of the sidebar that opens, and
-choose <strong>Install Package</strong>.</li>
+<strong>Packages</strong> icon in the Activity Bar on the left, or open
+the Command Palette and run <code>View: Packages</code>.</li>
+<li>Click <strong>Install Package</strong> in the pane’s action
+bar.</li>
 <li>Type <code>pandas</code>, select it from the results, and install
 it.</li>
-<li>Do the same for <code>seaborn</code>.</li>
-</ol><p>Installing <code>seaborn</code> also brings in the other packages it
-builds on, including <code>matplotlib</code>, so you do not need to
-install those separately.</p>
-<div id="if-the-packages-pane-doesnt-work" class="callout">
+<li>Do the same for <code>seaborn</code> and for
+<code>ipykernel</code>.</li>
+</ol><div id="if-the-packages-pane-doesnt-work" class="callout">
 <div class="callout-square">
 <i class="callout-icon" data-feather="bell"></i>
 </div>
@@ -458,7 +465,7 @@ install those separately.</p>
 <p>If you have any trouble with the Packages pane, you can install the
 packages another way: open a terminal in Positron (<strong>Terminal →
 New Terminal</strong>) and run
-<code>conda install pandas seaborn</code>.</p>
+<code>conda install pandas seaborn ipykernel</code>.</p>
 </div>
 </div>
 </div>
