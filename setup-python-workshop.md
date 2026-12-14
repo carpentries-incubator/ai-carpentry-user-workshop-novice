@@ -1,5 +1,5 @@
 ---
-title: Setup for R workshops
+title: Setup for Python workshops
 ---
 
 ## Install Python and Positron
