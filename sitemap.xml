@@ -58,6 +58,12 @@
     <loc>https://carpentries-incubator.github.io/ai-carpentry-user-workshop-novice/instructor/reference.html</loc>
   </url>
   <url>
+    <loc>https://carpentries-incubator.github.io/ai-carpentry-user-workshop-novice/instructor/setup-python-workshop.html</loc>
+  </url>
+  <url>
+    <loc>https://carpentries-incubator.github.io/ai-carpentry-user-workshop-novice/instructor/setup-r-workshop.html</loc>
+  </url>
+  <url>
     <loc>https://carpentries-incubator.github.io/ai-carpentry-user-workshop-novice/instructor-notes.html</loc>
   </url>
   <url>
@@ -71,5 +77,11 @@
   </url>
   <url>
     <loc>https://carpentries-incubator.github.io/ai-carpentry-user-workshop-novice/reference.html</loc>
+  </url>
+  <url>
+    <loc>https://carpentries-incubator.github.io/ai-carpentry-user-workshop-novice/setup-python-workshop.html</loc>
+  </url>
+  <url>
+    <loc>https://carpentries-incubator.github.io/ai-carpentry-user-workshop-novice/setup-r-workshop.html</loc>
   </url>
 </urlset>
