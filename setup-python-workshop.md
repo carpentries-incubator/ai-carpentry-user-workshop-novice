@@ -100,21 +100,27 @@ You can see which environment is active, and switch between environments, using 
 
 The Miniforge "base" environment should also appear there, but we will keep working in the example-files environment.
 
-### Install `pandas` and `seaborn`
+### Install the required packages
 
-1. Open the **Packages pane**: click the **Packages** icon (the one that looks like a cardboard box) in the Activity Bar on the left, or open the Command Palette and run `View: Packages`.
-2. Click the three dots at the top-right of the sidebar that opens, and choose **Install Package**.
+We need three packages:
+
+- `pandas` and `seaborn`, which we use throughout the lesson, and
+- `ipykernel`, which is what lets Positron run Python interactively in its **Console**.
+
+Positron may offer to install `ipykernel` for you automatically when you first open the Console or create the environment.
+If it does, accept. 
+Otherwise, install it along with the others as below.
+
+1. Open the **Packages pane**: click the **Packages** icon in the Activity Bar on the left, or open the Command Palette and run `View: Packages`.
+2. Click **Install Package** in the pane's action bar.
 3. Type `pandas`, select it from the results, and install it.
-4. Do the same for `seaborn`.
-
-Installing `seaborn` also brings in the other packages it builds on, including `matplotlib`, so you do not need to install those separately.
+4. Do the same for `seaborn` and for `ipykernel`.
 
 ::::::::::::::::::::::::::::::::::::::::: callout
 
 ### If the Packages pane doesn't work
 
-If you have any trouble with the Packages pane, you can install the packages another way: 
-open a terminal in Positron (**Terminal → New Terminal**) and run `conda install pandas seaborn`.
+If you have any trouble with the Packages pane, you can install the packages another way: open a terminal in Positron (**Terminal → New Terminal**) and run `conda install pandas seaborn ipykernel`.
 
 :::::::::::::::::::::::::::::::::::::::::::::::::::
 
